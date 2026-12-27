@@ -23,5 +23,5 @@ def total(items):
 
 def split_bill(amount, people):
     """Split a bill into whole-paise shares that add up to the full amount."""
-    share = amount // people
-    return [share] * people
+    share, extra = divmod(amount, people)
+    return [share + 1] * extra + [share] * (people - extra)
