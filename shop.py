@@ -11,7 +11,7 @@ def subtotal(items):
 
 def shipping(amount):
     """Orders of Rs 500 or more ship free."""
-    if amount > FREE_SHIPPING_FROM:
+    if amount >= FREE_SHIPPING_FROM:
         return 0
     return SHIPPING_FEE
 
